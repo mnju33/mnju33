@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="224" viewBox="0 0 960 224">
+<title>Minju Cho | Analog IC Design</title>
+<defs>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M0 28V0H28" stroke="#304161" stroke-width="1" fill="none"/></pattern>
+<linearGradient id="fade"><stop stop-color="#10182e"/><stop offset="1" stop-color="#10182e" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="960" height="224" rx="18" fill="#10182e"/>
+<rect x="448" width="504" height="224" fill="url(#grid)"/>
+<rect x="448" width="170" height="224" fill="url(#fade)"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="49" y="56" fill="#70edda" font-size="16" letter-spacing="3">ANALOG IC DESIGN</text>
+<text x="45" y="130" fill="#f6f8ff" font-size="62" font-weight="bold" letter-spacing="-2">Minju Cho</text>
+<text x="49" y="177" fill="#bbc9e6" font-size="21">Oscillators &amp; clock generation</text>
+</g>
+<path d="M504 112H931" stroke="#7586a2" stroke-dasharray="3 6"/>
+<g fill="none" stroke-width="4" stroke-linecap="round">
+<path stroke="#70edda" d="M504 112c18-32 34-56 56-56s38 24 56 56 34 56 56 56 38-24 56-56 34-56 56-56 38 24 56 56 34 56 56 56q15 0 28-17"/>
+<path stroke="#b399ff" d="M504 168c22 0 38-24 56-56s34-56 56-56 38 24 56 56 34 56 56 56 38-24 56-56 34-56 56-56 38 24 56 56q16 29 28 39"/>
+</g>
+<circle cx="560" cy="56" r="6" fill="#70edda"/><circle cx="616" cy="56" r="6" fill="#b399ff"/>
+<path d="M560 43V31H616V43" stroke="#b5c6e5" fill="none"/>
+<text x="630" y="37" font-family="monospace" fill="#cedaf4" font-size="16">90°</text>
+</svg>
