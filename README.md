@@ -15,6 +15,3 @@ I modeled a two-stage differential ring oscillator with injection locking and st
 **8–10 GHz design target** · MIPI display interface
 
 I used EMX to compare metal stacks and evaluated 597 capacitor bank layouts for an LC oscillator.
-
-> **Three design questions**  
-> What shapes phase noise, limits output swing, and changes tank Q from one tuning code to the next?
