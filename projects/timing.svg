@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300"><rect width="960" height="300" rx="16" fill="#10182e"/><g font-family="DejaVu Sans, sans-serif" font-size="21" fill="#eaf0ff"><path d="M170 55V256M330 120V256M810 55V256" stroke="#8497b7" stroke-dasharray="5 5"/>
+<path d="M170 63V48H810V63M170 230V245H330V230" fill="none" stroke="#adc1e4" stroke-width="2"/>
+<text x="490" y="34" text-anchor="middle">One cycle · 62.5 ps</text><text x="250" y="277" text-anchor="middle" fill="#70edda">15.625 ps</text>
+<text x="34" y="112">I</text><text x="34" y="202">Q</text>
+<path d="M88 127H170V78H490V127H810V78H918" stroke="#70edda" fill="none" stroke-width="4"/>
+<path d="M88 217H330V168H650V217H918" stroke="#b399ff" fill="none" stroke-width="4"/>
+<circle cx="170" cy="102" r="7" fill="#70edda"/><circle cx="330" cy="192" r="7" fill="#b399ff"/><text x="916" y="277" text-anchor="end" fill="#b9cbe5">Ideal quadrature · 16 GHz</text></g></svg>
