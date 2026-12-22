@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="114" viewBox="0 0 960 114">
+<rect width="960" height="114" rx="16" fill="#10182e"/>
+<g font-family="DejaVu Sans, sans-serif"><text x="34" y="69" fill="#70edda" font-size="34" font-weight="bold">01</text>
+<path stroke="#46536d" d="M112 25v64"/>
+<text x="144" y="53" font-size="31" font-weight="bold" fill="#f6f8ff">Quadrature clock</text>
+<text x="145" y="86" font-size="21" fill="#70edda">≈16 GHz  ·  Simulation</text></g>
+<g fill="none" stroke-width="3.5" stroke-linejoin="round"><path stroke="#70edda" d="M640 48h14V20h56v28h56V20h56v28h56V20h42"/><path stroke="#b399ff" d="M640 94h42V66h56v28h56V66h56v28h56V66h14"/><path stroke="#b3c2dc" stroke-width="1.5" stroke-dasharray="3 4" d="M654 52V16M682 62V16M654 12h28"/></g></svg>
