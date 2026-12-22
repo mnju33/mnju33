@@ -1,25 +1,31 @@
 ![Minju Cho · Analog IC Design · Oscillators and clock generation](quadrature.svg)
 
-I design **high-frequency clock circuits and oscillators**. I use circuit simulations to analyze signal timing and study how component placement and routing affect circuit performance.
+I design **high-frequency clock circuits and oscillators**. My work spans circuit simulation, automated layout, and electromagnetic analysis. I use timing measurements and extracted device models to check how well a design meets its targets.
 
-![01 · Quadrature clock · Simulation at approximately 16 GHz](clock.svg)
+## Selected projects
 
-### Keeping two clock signals a quarter cycle apart
+[![01 · Quadrature clock · Simulation at approximately 16 GHz](clock.svg)](https://github.com/mnju33/mnju33/blob/main/projects/qll.md)
 
-At 16 GHz, one clock cycle lasts 62.5 ps. To maintain a 90° phase difference, the rising edges of the two signals need to be **about 15.6 ps apart**.
+### [Quadrature clock design and phase analysis](https://github.com/mnju33/mnju33/blob/main/projects/qll.md)
 
-- I designed a ring oscillator that locks to an external reference and analyzed how reference signal strength affects phase error.
-- I measured the time between rising edges in simulated waveforms and calculated how far the phase difference deviated from 90°.
+At 16 GHz, two clock signals need to rise just **15.625 ps apart** to maintain a 90° phase difference. I designed an injection-locked ring oscillator, analyzed the conditions for synchronization, and calculated phase error from simulated waveforms.
 
-![02 · LC-VCO tank · 8–10 GHz design target](tuning.svg)
-
-### Designing for an 8–10 GHz tuning range
-
-For a MIPI display interface, I calculated the capacitance range needed to tune an LC oscillator from 8 to 10 GHz. I then compared component options to balance **tuning range and energy loss**.
-
-- I varied the dimensions of voltage-controlled capacitors (varactors) and simulated how process variations affected their performance.
-- I used EMX to compare losses across metal stacks and checked component placement and pin order in **597 capacitor bank layouts**.
+[Explore the timing diagram and phase calculations →](https://github.com/mnju33/mnju33/blob/main/projects/qll.md)
 
 ---
 
-**Tools**　`Spectre`　`EMX`　 **Verification**　`LVS`　`PEX`
+[![02 · LC-VCO tank · 8–10 GHz design target](tuning.svg)](https://github.com/mnju33/mnju33/blob/main/projects/vco.md)
+
+### [LC-VCO tank design for a MIPI display interface](https://github.com/mnju33/mnju33/blob/main/projects/vco.md)
+
+I translated an **8–10 GHz tuning target** into a capacitance budget, compared device geometries, and checked 597 capacitor bank layouts. Post-layout simulations showed how routing could shift the tuning range even when the capacitance span stayed almost constant.
+
+[Explore the tuning budget and layout verification →](https://github.com/mnju33/mnju33/blob/main/projects/vco.md)
+
+## Tools and methods
+
+| Area | What I do |
+| --- | --- |
+| Circuit simulation · **Spectre** | Analyze clock timing and compare device behavior across process corners. |
+| Layout verification · **Calibre** | Check layout against schematic (LVS) and extract parasitic resistance and capacitance (PEX). |
+| Electromagnetic simulation · **EMX** | Compare component losses and check how mesh resolution affects the results. |
