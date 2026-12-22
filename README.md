@@ -1,24 +1,24 @@
 ![Minju Cho · Analog IC Design · Oscillators and clock generation](quadrature.svg)
 
-**고주파 클록과 발진 회로**를 설계합니다. 회로 시뮬레이션으로 신호의 타이밍을 분석하고, 칩에 부품을 배치하고 배선했을 때 전기적 특성이 어떻게 달라지는지 확인합니다.
+I design **high-frequency clock circuits and oscillators**. I use circuit simulations to analyze signal timing and study how component placement and routing affect circuit performance.
 
-![01 · Quadrature clock · 약 16 GHz 시뮬레이션](clock.svg)
+![01 · Quadrature clock · Simulation at approximately 16 GHz](clock.svg)
 
-### 두 클록의 시간 차이를 한 주기의 ¼로 맞추기
+### Keeping two clock signals a quarter cycle apart
 
-16 GHz에서는 한 주기가 약 62.5 ps입니다. 두 신호가 90° 간격을 유지하려면 한쪽 신호가 다른 쪽보다 **약 15.6 ps** 늦게 도착해야 합니다.
+At 16 GHz, one clock cycle lasts 62.5 ps. To maintain a 90° phase difference, the rising edges of the two signals need to be **about 15.6 ps apart**.
 
-- 외부 기준 신호에 동기화되는 링 발진기를 설계하고, 기준 신호의 세기가 두 클록의 위상 오차에 미치는 영향을 분석했습니다.
-- 시뮬레이션 파형에서 두 신호가 상승하는 시점의 차이를 측정해 90°에서 얼마나 벗어나는지 계산했습니다.
+- I designed a ring oscillator that locks to an external reference and analyzed how reference signal strength affects phase error.
+- I measured the time between rising edges in simulated waveforms and calculated how far the phase difference deviated from 90°.
 
-![02 · LC-VCO tank · 8–10 GHz 설계 목표](tuning.svg)
+![02 · LC-VCO tank · 8–10 GHz design target](tuning.svg)
 
-### 디스플레이용 발진기의 주파수 조절 범위 설계
+### Designing for an 8–10 GHz tuning range
 
-MIPI 디스플레이 인터페이스용 발진기가 목표 주파수 범위를 다룰 수 있도록 필요한 정전용량을 계산했습니다. 이후 **주파수 조절 범위와 에너지 손실**을 함께 고려해 부품 후보를 비교했습니다.
+For a MIPI display interface, I calculated the capacitance range needed to tune an LC oscillator from 8 to 10 GHz. I then compared component options to balance **tuning range and energy loss**.
 
-- 전압에 따라 용량이 바뀌는 가변 커패시터의 치수를 바꿔 가며 공정 편차에 따른 특성을 분석했습니다.
-- EMX로 금속층 구성에 따른 손실을 비교하고, **597개 커패시터 뱅크 레이아웃**의 배치와 핀 순서를 점검했습니다.
+- I varied the dimensions of voltage-controlled capacitors (varactors) and simulated how process variations affected their performance.
+- I used EMX to compare losses across metal stacks and checked component placement and pin order in **597 capacitor bank layouts**.
 
 ---
 
